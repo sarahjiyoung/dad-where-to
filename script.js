@@ -1,5 +1,5 @@
 // ★ 공개 사용이 허용된 TourAPI 일반 인증키(Decoding)를 입력하세요.
-const SERVICE_KEY = "e7ddc6a542f3e700a0320693d24452e0d7628774c031b06cbfe4174e51331708";
+const SERVICE_KEY = "자기 인증키 입력";
 const BASE = "https://apis.data.go.kr/B551011/KorService2/";
 const TOTAL = 10;
 const ROWS = 12;
